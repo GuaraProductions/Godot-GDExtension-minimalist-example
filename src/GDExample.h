@@ -3,7 +3,7 @@
 #include <godot_cpp/classes/sprite2d.hpp>
 #include <godot_cpp/variant/array.hpp>
 #include <godot_cpp/classes/packed_scene.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 
 namespace godot {
 

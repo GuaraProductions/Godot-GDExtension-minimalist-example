@@ -4,10 +4,11 @@
 #include <godot_cpp/variant/array.hpp>
 #include <godot_cpp/variant/dictionary.hpp>
 #include <godot_cpp/variant/typed_array.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 #include <cstdlib>
 #include <vector>
 #include <map>
+#include <string>
 
 namespace godot {
 

@@ -26,7 +26,7 @@ lib_filename = "{}gdexample{}{}".format(env.subst('$SHLIBPREFIX'), env["suffix"]
 
 # Creates a SCons target for the path with our sources.
 library = env.SharedLibrary(
-    "{}/bin/{}".format(projectdir, lib_filename),
+    "{}/addons/meu-plugin-em-cpp/bin/{}".format(projectdir, lib_filename),
     source=sources,
 )
 

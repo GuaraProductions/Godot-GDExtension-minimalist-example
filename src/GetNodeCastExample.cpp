@@ -1,6 +1,6 @@
 #include "GetNodeCastExample.h"
 #include <godot_cpp/core/class_db.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 
 using namespace godot;
 
@@ -21,7 +21,7 @@ void GetNodeCastExample::demo_get_node_cast(NodePath p_path) {
     }
 
     // Tentamos converter para Sprite2D usando Object::cast_to
-    Sprite2D *n2d = Object::cast_to<Node2D>(obj);
+    Node2D *n2d = Object::cast_to<Node2D>(obj);
     if (n2d) {
         // Exemplo de uso: imprimir posição
         UtilityFunctions::print("demo_get_node_cast: nó é Sprite2D, posição:", n2d->get_position());

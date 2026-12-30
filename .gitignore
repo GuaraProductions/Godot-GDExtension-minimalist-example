@@ -1,0 +1,30 @@
+# Godot
+.godot/
+*.gen.*
+
+# Build artifacts
+build/
+build-*/
+bin/
+.sconsign*.dblite
+.scons_cache/
+compile_commands.json
+*.o
+*.os
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.obj
+*.pdb
+*.exp
+*.pyc
+
+# Compiled addon binaries
+projeto-com-cmaismais/addons/meu-plugin-em-cpp/bin/*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

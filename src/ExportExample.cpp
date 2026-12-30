@@ -30,7 +30,7 @@ void ExportExample::_bind_methods() {
         &ExportExample::set_exported_float
     );
     ADD_PROPERTY(
-        PropertyInfo(Variant::REAL, "exported_float"),
+        PropertyInfo(Variant::FLOAT, "exported_float"),
         "set_exported_float",
         "get_exported_float"
     );

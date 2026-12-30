@@ -1,13 +1,11 @@
 #include "VectorParamExample.h"
 #include <godot_cpp/core/class_db.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 
 using namespace godot;
 
 void VectorParamExample::_bind_methods() {
     ClassDB::bind_method(D_METHOD("demo_vector_param"), &VectorParamExample::demo_vector_param);
-    ClassDB::bind_method(D_METHOD("pass_by_value", "v"), &VectorParamExample::pass_by_value);
-    ClassDB::bind_method(D_METHOD("pass_by_ref", "v"), &VectorParamExample::pass_by_ref);
 }
 
 void VectorParamExample::pass_by_value(std::vector<int> v) {

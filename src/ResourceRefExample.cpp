@@ -1,6 +1,6 @@
 #include "ResourceRefExample.h"
 #include <godot_cpp/core/class_db.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 #include <godot_cpp/classes/resource_loader.hpp>
 
 using namespace godot;
@@ -21,7 +21,7 @@ Ref<Texture2D> ResourceRefExample::get_texture() const {
 }
 
 void ResourceRefExample::load_and_inspect(String path) {
-    Ref<Resource> r = ResourceLoader::load(path);
+    Ref<Resource> r = ResourceLoader::get_singleton()->load(path);
     if (!r.is_valid()) {
         UtilityFunctions::print("load_and_inspect: falha ao carregar:", path);
         return;

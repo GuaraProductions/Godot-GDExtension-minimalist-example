@@ -1,6 +1,6 @@
 #include "SignalExample.h"
 #include <godot_cpp/core/class_db.hpp>
-#include <godot_cpp/core/utility_functions.hpp>
+#include <godot_cpp/variant/utility_functions.hpp>
 
 using namespace godot;
 
@@ -36,7 +36,7 @@ void SignalExample::emit_custom_signal() {
 // sempre que `emit_custom_signal()` emitir o sinal.
 void SignalExample::connect_to_self() {
     // connect(signal_name, target_object, method_name)
-    connect("custom_signal", this, "on_custom_signal");
+    connect("custom_signal", Callable(this, "on_custom_signal"));
 }
 
 // Conecta o sinal deste objeto a um método de outro `Object`.
@@ -48,7 +48,7 @@ void SignalExample::connect_to_node(Object *p_target, String p_method_name) {
         UtilityFunctions::print("connect_to_node: target is null");
         return;
     }
-    connect("custom_signal", p_target, p_method_name);
+    connect("custom_signal", Callable(p_target, p_method_name));
 }
 
 // Callback que demonstra tratamento do sinal.

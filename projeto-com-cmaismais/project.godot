@@ -17,7 +17,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 config/name="ProjetoComCmaismais"
 run/main_scene="uid://bwvvnh7f2kd27"
 config/features=PackedStringArray("4.8", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://icon.png"
 
 [rendering]
 
